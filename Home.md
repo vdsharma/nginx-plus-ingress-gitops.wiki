@@ -1,2 +1,2 @@
-Deploying NGINX Plus Ingress controller.
+# Deploying NGINX Plus Ingress controller.
 
